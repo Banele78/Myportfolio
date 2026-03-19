@@ -1,6 +1,6 @@
 import { ExternalLink, Github } from "lucide-react";
 import FreshFitsImageLogo from "../assets/freshFitsLogo.png";
-import FreshFitsImage from "../assets/freshFits.png";
+import FreshFitsImage from "../assets/freshfits.png";
 
 const featuredProject = {
   title: "FreshFits",
@@ -26,7 +26,7 @@ const projects = [
       "A social platform that allows users to create posts, interact through comments and likes, and engage with content from other users in a community-driven environment.",
     tools: ["React.js", "CSS", "Spring Boot"],
     url: "https://aesthesticshub.netlify.app",
-    github: "https://github.com/Banele78",
+    github: "https://github.com/Banele78/aestheticsHub-2.2",
   },
   {
     title: "ConvoSync",
@@ -34,7 +34,7 @@ const projects = [
       "A real-time chat application focused on seamless and secure communication, with responsive design and cloud-based messaging support.",
     tools: ["React", "JavaScript", "CSS", "Firebase"],
     url: "https://convosync.netlify.app/",
-    github: "https://github.com/Banele78",
+    github: "https://github.com/Banele78/chatApp",
   },
   {
     title: "NumWise Calculator",
@@ -42,7 +42,7 @@ const projects = [
       "A responsive calculator application that performs core arithmetic operations through a simple and user-friendly interface.",
     tools: ["React", "JavaScript", "CSS", "HTML"],
     url: "https://numwise.netlify.app/",
-    github: "https://github.com/Banele78",
+    github: "https://github.com/Banele78/Calculator",
   },
 ];
 
